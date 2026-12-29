@@ -22,7 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Cast Iron","alternateName":"Qwota","operatingSystem":"iOS","applicationCategory":"HealthApplication","url":"https://getcastiron.com/","installUrl":"https://apps.apple.com/app/id6755733372","description":"Log workouts, meals and runs in one app, with a coach who looks at your training and your food. Free to start, for iPhone and Apple Watch.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <style>
 @font-face{font-family:Forged;src:url(fonts/cast-iron-forged.ttf) format("truetype");font-display:swap}
-:root{color-scheme:light;--sans:Inter,system-ui,sans-serif;--num:'Crimson Pro',Georgia,serif;--i-p-gym:url(images/site/p-gym.webp);--i-p-food:url(images/site/p-food.webp);--i-p-watch:url(images/site/p-watch.webp);--i-p-rest:url(images/site/p-rest.webp);--i-p-run:url(images/site/p-run.webp);--i-p-pose:url(images/site/p-pose.webp);--i-weeks:url(images/site/weeks.webp);--i-bill:url(images/site/bill.webp);--i-icon:url(images/site/icon.webp);--i-f-scan:url(images/site/f-scan.webp);--i-f-plate:url(images/site/f-plate.webp);--i-f-trend:url(images/site/f-trend.webp);--i-f-more:url(images/site/f-more.webp);--i-f-meals:url(images/site/f-meals.webp);--i-qr:url(images/site/qr.svg)}
+:root{color-scheme:light;--sans:Inter,system-ui,sans-serif;--num:'Crimson Pro',Georgia,serif;--i-p-gym:url(images/site/p-gym.webp);--i-p-food:url(images/site/p-food.webp);--i-p-watch:url(images/site/p-watch.webp);--i-p-rest:url(images/site/p-rest.webp);--i-p-run:url(images/site/p-run.webp);--i-p-pose:url(images/site/p-pose.webp);--i-weeks:url(images/site/weeks.webp);--i-icon:url(images/site/icon.webp?v=2);--i-f-scan:url(images/site/f-scan.webp);--i-f-plate:url(images/site/f-plate.webp);--i-f-trend:url(images/site/f-trend.webp);--i-f-more:url(images/site/f-more.webp);--i-f-meals:url(images/site/f-meals.webp);--i-qr:url(images/site/qr.svg)}
 html{-webkit-text-size-adjust:100%;scroll-behavior:auto;overflow-x:clip}
 body{margin:0;background:#fff;color:#17191b;font-family:var(--sans);line-height:1.5}
 a{color:inherit;text-decoration:none}[id]{scroll-margin-top:16px}
@@ -38,7 +38,7 @@ button:focus-visible,a:focus-visible,.cards:focus-visible{outline:2px solid #5b8
 .s h2{font-weight:700;letter-spacing:-.035em;line-height:1.08;font-size:clamp(30px,3.9cqi,48px)}
 .s h3{font-weight:600;font-size:20px;letter-spacing:-.02em}
 .nav{display:flex;align-items:center;justify-content:space-between;padding:16px var(--gut);gap:16px}
-.brand{font:400 25px/1 Forged,Inter,sans-serif;white-space:nowrap}
+.brand{font:400 25px/1 Forged,Inter,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:11px}.brand img{border-radius:9px;display:block}.foot .brand img{border-radius:8px}.foot .brand{font-size:21px}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:500}
 .btn{display:inline-block;font-weight:600;font-size:15.5px;border-radius:99px;padding:13px 23px;background:var(--b);color:var(--bf);white-space:nowrap}
 .nav .btn{padding:9px 17px;font-size:14px}
@@ -48,15 +48,14 @@ button:focus-visible,a:focus-visible,.cards:focus-visible{outline:2px solid #5b8
 .live{display:grid;grid-template-columns:1fr auto auto;gap:2px 10px;align-items:center;background:#1e2124e8;border:1px solid #ffffff24;color:#fff;border-radius:22px;padding:14px 16px;font-size:12.5px;line-height:1.35}
 .live b{grid-column:1/3;white-space:nowrap}.live u,.live em{grid-column:2/4}.live .w{white-space:nowrap}.live em{justify-self:end;white-space:nowrap}.live b{font-weight:600;font-size:13.5px}.live i{font:600 15px var(--num);text-align:right;font-variant-numeric:lining-nums tabular-nums}.live .n{font:700 25px/1.15 var(--num);font-variant-numeric:lining-nums}.live .n small{font:500 14px var(--sans);color:#b9bfc5}.live .w{color:#c9ced3;font-weight:500}.live u{text-decoration:none;text-align:right;color:#c9ced3;font-weight:600;font-size:11.5px}.live em{font-style:normal;font-weight:600;background:#dfe4e8;color:#111;border-radius:99px;padding:5px 12px}
 .weeks{background:var(--i-weeks) center/103.5% 107%;aspect-ratio:1200/564}
-.bill{position:relative;aspect-ratio:594/760}.bill::before{content:"";position:absolute;left:8%;right:8%;bottom:-3.5%;height:9%;border-radius:50%;background:radial-gradient(closest-side,#0006,#0000)}.bill::after{content:"";position:absolute;inset:0;background:var(--i-bill) center/contain no-repeat}
 .pad{padding:clamp(56px,7.5cqi,92px) var(--gut)}
 .price{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--l);margin-top:32px}
 .price>div{padding:24px 24px 0 0}.price>div+div{padding-left:24px;border-left:1px solid var(--l)}
 .price strong{display:block;font:700 46px/1.15 var(--num)}.price span{color:var(--m);font-size:15px;display:block}
 .foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;padding:28px var(--gut);border-top:1px solid var(--l);font-size:13.5px;color:var(--m)}.foot .brand{color:var(--b)}
-.coach{display:grid;grid-template-columns:1fr auto;gap:6cqi;align-items:center}.coach .bill{width:clamp(140px,17cqi,205px);margin-right:4cqi}.coach+.pad{padding-top:12px}
+.coach{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,5cqi,72px);align-items:center}
 .coach p{color:var(--m);margin-top:14px;max-width:52ch}
-@container (max-width:700px){.nav ul{display:none}.price{grid-template-columns:1fr;gap:22px}.price>div,.price>div+div{padding:20px 0 0;border-left:0}.price>div+div{border-top:1px solid var(--l)}.coach{grid-template-columns:1fr}.coach .bill{order:-1;justify-self:start}}
+@container (max-width:700px){.nav ul{display:none}.price{grid-template-columns:1fr;gap:22px}.price>div,.price>div+div{padding:20px 0 0;border-left:0}.price>div+div{border-top:1px solid var(--l)}.coach{grid-template-columns:1fr}}
 
 .get{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.qr{background:var(--i-qr) center/contain no-repeat;width:84px;aspect-ratio:1;border-radius:10px;flex:none}
 .scan{display:flex;align-items:center;gap:12px;font-size:13.5px;line-height:1.35;color:var(--m)}
@@ -126,11 +125,39 @@ button:focus-visible,a:focus-visible,.cards:focus-visible{outline:2px solid #5b8
 
 .end,.foot{box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}.end{--band:#eff1f2}.foot{--band:#fff;border-top:0}
 @container (max-width:700px){.stick{margin-bottom:max(16px,env(safe-area-inset-bottom,0px))}}
+
+.coach .pro{margin:18px 0 0}
+.kb{position:relative;background:#eff1f2;border-radius:26px;height:680px;display:grid;place-items:center;min-width:0;overflow:hidden}
+.kb .pp{position:absolute;right:10px;top:10px;z-index:2;width:44px;height:44px;border:0;background:none;color:#565d64;cursor:pointer;display:grid;place-items:center;border-radius:50%}.kb .pp svg{width:16px;height:16px}
+.ph{width:min(312px,calc(100% - 28px));height:636px;border-radius:52px;background:#fff;border:9px solid #111315;box-shadow:0 8px 22px #00000024;display:grid;grid-template-rows:auto auto 1fr auto;padding:0 13px 22px;position:relative;overflow:hidden;font-size:14.5px;line-height:1.4}
+.ph::after{content:"";position:absolute;bottom:7px;left:50%;width:104px;height:4px;margin-left:-52px;border-radius:9px;background:#17191b}
+.ph .st{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:13px;padding:13px 13px 8px}.ph .st b{position:absolute;left:50%;top:10px;width:84px;height:24px;margin-left:-42px;border-radius:99px;background:#111315}.ph .st svg{height:11px}
+.ph .hd{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;padding:6px 0 8px}.ph .hd i{width:32px;height:32px;border-radius:50%;background:#eff1f2;display:grid;place-items:center}.ph .hd svg{width:14px}
+.ph .col{position:relative;overflow:hidden;min-width:0;-webkit-mask:linear-gradient(#0000,#000 26px);mask:linear-gradient(#0000,#000 26px)}
+.ph .list{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:9px;padding:0 0 12px 44px;transition:opacity .3s}
+.ph .hi{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;text-align:center;text-wrap:balance;gap:6px;padding:0 14px 10px;color:#565d64;transition:opacity .3s}.ph .hi b{color:#17191b;font-size:18px;font-weight:600;letter-spacing:-.02em;margin-top:12px}
+.ph .off{opacity:0}
+.ph .bl{position:relative;aspect-ratio:264/338;width:96px}.ph .list .bl{position:absolute;left:0;width:36px}
+.ph .bl img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .18s}.ph .bl img:first-child,.ph .bl img.on{opacity:1}
+.ph .nod{animation:nod .5s cubic-bezier(.3,.7,.3,1)}@keyframes nod{40%{transform:translateY(-6%) rotate(-3deg)}}
+.ph .u,.ph .b{border-radius:18px;padding:8px 13px;width:fit-content;max-width:92%}.ph .u{align-self:flex-end;background:#17191b;color:#fff;max-width:100%}
+.ph .b{background:#f1f2f3;position:relative;text-wrap:pretty}.ph .b.me::before{content:"";position:absolute;left:-7px;top:12px;border:6px solid #0000;border-right:8px solid #f1f2f3;border-left:0}
+.ph .dots{display:flex;gap:5px;padding:14px 15px}.ph .dots i{width:7px;height:7px;border-radius:50%;background:#7d858c;animation:dot 1s infinite}.ph .dots i:nth-child(2){animation-delay:.15s}.ph .dots i:nth-child(3){animation-delay:.3s}@keyframes dot{0%,60%,100%{opacity:.35;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.ph .cd{border:1px solid #d5d9dc;border-radius:18px;background:#fff;padding:12px 13px;font-size:12.5px}.ph .cd h4{margin:0 0 6px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}.ph .cd svg{width:17px;height:17px;flex:none}
+.ph .r{display:flex;justify-content:space-between;gap:10px;padding:3px 0;line-height:1.35}.ph .r span{color:#565d64;white-space:nowrap;font-variant-numeric:tabular-nums}.ph .r.tot{border-top:1px solid #d5d9dc;margin-top:5px;padding-top:7px;font-weight:600}.ph .r.tot span{color:#17191b}
+.ph .pb{font-size:12px;margin-top:8px;font-variant-numeric:tabular-nums}.ph .pb i{display:block;height:5px;border-radius:9px;background:#e3e6e8;margin-top:4px;overflow:hidden}.ph .pb i::before{content:"";display:block;height:100%;width:var(--w);background:#17191b;border-radius:9px;transform-origin:left;animation:grow .8s .15s cubic-bezier(.3,.7,.3,1) backwards}@keyframes grow{from{transform:scaleX(0)}}
+.ph .act,.ph .ok{height:36px;margin-top:9px;display:flex;align-items:center;gap:7px}.ph .act{border-radius:12px;background:#17191b;color:#fff;font-weight:600;justify-content:center;transition:transform .15s,background .2s}.ph .act.dn{transform:scale(.96);background:#3a3f44}
+.ph .ok{color:#2b7a3c;font-weight:600;border-top:1px solid #d5d9dc;padding-top:9px;margin-bottom:-3px}.ph .ok em{margin-left:auto;font-style:normal;font-size:12.5px;color:#17191b;background:#eff1f2;border-radius:99px;padding:4px 12px}
+.ph .cp{background:#f1f2f3;border-radius:99px;height:42px;display:flex;align-items:center;gap:8px;padding:0 6px 0 15px;font-size:14px;color:#656c73;min-width:0}.ph .cp span{flex:1;white-space:nowrap;overflow:hidden}.ph .cp.ty span{color:#17191b}.ph .cp.ty span::after{content:"";display:inline-block;width:2px;height:1.1em;background:#17191b;vertical-align:-.2em;margin-left:2px}
+.ph .cp i{width:30px;height:30px;border-radius:50%;background:#c3c8cc;display:grid;place-items:center;transition:background .2s,transform .15s;flex:none}.ph .cp.ty i{background:#17191b}.ph .cp i.dn{transform:scale(.86)}.ph .cp i svg{width:15px}
+@container (max-width:700px){.kb{height:716px;padding-bottom:36px}.kb .pp{top:auto;right:50%;margin-right:-22px;bottom:4px}}
+@media (prefers-reduced-motion:reduce){.ph *,.ph *::before{animation:none!important;transition:none!important}}
+@media (max-width:359px){.ph{font-size:13px}.ph .list{padding-left:40px}.ph .list .bl{width:33px}.ph .cd{font-size:10.5px;padding:10px}.ph .r{gap:6px}.ph .pb,.ph .ok em{font-size:10.5px}}
 </style>
 </head>
 <body>
 <div class="page" id="top"><div class="s A">
-<header class="nav"><a class="brand" href="#top">Cast Iron</a><nav aria-label="Page"><ul><li><a href="#features">Features</a></li><li><a href="#runs">Runs</a></li><li><a href="#recovery">Recovery</a></li><li><a href="#coach">Coach</a></li><li><a href="#pricing">Pricing</a></li></ul></nav><a class="btn" href="https://apps.apple.com/app/id6755733372" target="_blank" rel="noopener">Get the app</a></header>
+<header class="nav"><a class="brand" href="#top"><img src="images/site/icon.webp?v=2" alt="" width="38" height="38">Cast Iron</a><nav aria-label="Page"><ul><li><a href="#features">Features</a></li><li><a href="#runs">Runs</a></li><li><a href="#recovery">Recovery</a></li><li><a href="#coach">Coach</a></li><li><a href="#pricing">Pricing</a></li></ul></nav><a class="btn" href="https://apps.apple.com/app/id6755733372" target="_blank" rel="noopener">Get the app</a></header>
 <main>
 <div class="hero"><h1>Lift. Fuel.<br>Recover.</h1>
 <div><p>Log your workouts and meals in one app. Kettle Bill, the built-in coach, looks at both and helps you decide what to do next.</p>
@@ -224,8 +251,14 @@ button:focus-visible,a:focus-visible,.cards:focus-visible{outline:2px solid #5b8
 <h2>Good session? Share it.</h2><p class="d">Take a photo, add your workout, post it.</p><ul class="pts"><li><b>Your own photo or video</b> behind the card</li><li><b>Sized</b> for stories and posts</li><li><b>Free</b> for everyone</li></ul></div></div>
 <div class="pad coach" id="coach">
 <div>
-<h2>Meet Kettle Bill, your coach.</h2><p>Ask him anything. He knows your recent workouts and meals, and your sleep if you connect Apple Health. He comes with Pro.</p></div>
-<div class="bill" role="img" aria-label="Kettle Bill, a kettlebell with eyes"></div></div>
+<h2>Meet Kettle Bill, your coach.</h2><p>Ask him anything. He knows your recent workouts and meals, and your sleep if you connect Apple Health.</p><span class="pro">Included in Pro</span></div>
+<div class="kb"><button class="pp" type="button" aria-label="Pause" hidden></button>
+<div class="ph" role="img" aria-label="Chat with Kettle Bill on an iPhone. Someone asks for a push day. He answers: You got 205 for 5 on bench last time. Let's go for 6. Then he adds the workout.">
+<div class="st"><span>9:41</span><b></b><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.500" fill="none" stroke="#17191b"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#17191b"/><path d="M24 4v4c1-.3 1.500-1 1.500-2S25 4.300 24 4z" fill="#17191b"/></svg></div>
+<div class="hd"><i><svg viewBox="0 0 14 14" stroke="#17191b" stroke-width="2" stroke-linecap="round"><path d="m2 2 10 10M12 2 2 12"/></svg></i>Kettle Bill<i><svg viewBox="0 0 14 4" fill="#17191b"><circle cx="2" cy="2" r="1.500"/><circle cx="7" cy="2" r="1.500"/><circle cx="12" cy="2" r="1.500"/></svg></i></div>
+<div class="col"><div class="hi off"><div class="bl"><img src="images/site/bill-smile.webp" alt=""><img src="images/site/bill-blink.webp" data-f="blink" alt=""><img src="images/site/bill-happy.webp" data-f="happy" alt=""><img src="images/site/bill-lookright.webp" data-f="lookright" alt=""><img src="images/site/bill-glanceup.webp" data-f="glanceup" alt=""></div><b>Hi, I'm Kettle Bill</b>Ask me about your training and nutrition, or tell me to build you a workout.</div>
+<div class="list"><div class="u">Build me a push day</div><div class="b me">You got 205 for 5 on bench last time. Let's go for 6.</div><div class="bl" style="top:42px"><img src="images/site/bill-smile.webp" alt=""></div><div class="cd"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M2 12h20M6 6v12M18 6v12M3 9v6M21 9v6"/></svg>Push Day</h4><div class="r">Bench Press<span>3×6 · 205 lb</span></div><div class="r">Incline Press<span>3×10 · 60 lb</span></div><div class="r">Cable Fly<span>3×12 · 30 lb</span></div><div class="r">Triceps Pushdown<span>3×12 · 50 lb</span></div><div class="ok"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m7.500 12.300 3 3 6-6.300" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>Added</div></div></div></div>
+<div class="cp"><span>Message your trainer</span><i><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V3M3.500 7.500 8 3l4.500 4.500"/></svg></i></div></div></div></div>
 <div class="sec also">
 <h2>Also inside.</h2><ul><li><b>Muscle map</b>See which muscles you trained.</li><li><b>Training load</b>See if your training is building or easing.</li><li><b>Exercise how-tos</b>Clear steps for 251 exercises.</li><li><b>Programs</b>5/3/1, nSuns, GZCLP and more.</li><li><b>Sleep<small class="pro">Pro</small></b>Last night, from Apple Health.</li><li><b>Macro reminders<small class="pro">Pro</small></b>Calories and protein, on your schedule.</li></ul></div>
 <div class="pad" id="pricing">
@@ -250,7 +283,7 @@ button:focus-visible,a:focus-visible,.cards:focus-visible{outline:2px solid #5b8
 <div class="scan"><span>Scan with<br>your iPhone</span>
 <div class="qr" role="img" aria-label="Scan code for the App Store page"></div></div></div>
 </main>
-<footer class="foot"><span class="brand">Cast Iron</span><nav class="links" aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><span>© 2026 Cast Iron (formerly Qwota)</span></footer></div>
+<footer class="foot"><span class="brand"><img src="images/site/icon.webp?v=2" alt="" width="32" height="32">Cast Iron</span><nav class="links" aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><span>© 2026 Cast Iron (formerly Qwota)</span></footer></div>
 </div>
 </div>
 <script>
@@ -263,6 +296,58 @@ var n=0;t.forEach(function(_,i){if(at(i)<=c.scrollLeft+60)n=i});
 if(c.scrollLeft+c.clientWidth>=c.scrollWidth-4)n=t.length-1;
 t.forEach(function(b,i){b.setAttribute('aria-pressed',i===n)});
 },{passive:true});
+})();
+/* Kettle Bill chat. Without script or motion, the finished chat in the page stays as is. */
+(function(){
+var K=document.querySelector('.kb');if(!K||matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver||!K.animate)return;
+var q=function(s){return K.querySelector(s)},L=q('.list'),HI=q('.hi'),CP=q('.cp'),TX=q('.cp span'),GO=q('.cp i'),PP=q('.pp'),seen=false,paused=false;
+var bell=q('.cd h4 svg').outerHTML,ok=q('.ok svg').outerHTML;
+var fork='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-2.500 1-4 4-4 7.500V14h4"/></svg>';
+var ic={pause:'<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h3.500v12H3zM9.500 2H13v12H9.500z"/></svg>',play:'<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2v12l10-6z"/></svg>'};
+function row(a,b,c){return '<div class="r '+(c||'')+'">'+a+'<span>'+b+'</span></div>'}
+function bar(t,w){return '<div class="pb">'+t+'<i style="--w:'+w+'%"></i></div>'}
+var TALKS=[
+{q:'Build me a push day',a:"You got 205 for 5 on bench last time. Let's go for 6.",c:'<h4>'+bell+'Push Day</h4>'+row('Bench Press','3×6 · 205 lb')+row('Incline Press','3×10 · 60 lb')+row('Cable Fly','3×12 · 30 lb')+row('Triceps Pushdown','3×12 · 50 lb'),btn:'Add workout',ok:'Added'},
+{q:'I had chicken and rice',a:'Logged it. You have 45 g of protein left today.',c:'<h4>'+fork+'Chicken and rice</h4>'+row('Grilled chicken','280 cal · 52 g')+row('White rice','205 cal · 4 g')+row('Total','485 cal · 56 g protein','tot')+bar('1,640 of 2,200 cal',74.5)+bar('135 of 180 g protein',75),ok:'Logged<em>Undo</em>'},
+{q:'How did I sleep?',a:"7.5 hours, and your HRV is 62. You're rested, so today is a good day to push."}];
+function el(c,h){var d=document.createElement('div');d.className=c;d.innerHTML=h||'';return d}
+/* time only passes while the phone is on screen and not paused */
+async function wait(ms){for(var t=0;t<ms;){var s=Math.min(50,ms-t);await new Promise(function(r){setTimeout(r,s)});if(seen&&!paused)t+=s}}
+function face(f){K.querySelectorAll('.bl img').forEach(function(m){m.classList.toggle('on',m.dataset.f===f)})}
+var AV=HI.querySelector('.bl').cloneNode(true);
+/* the list grows from the bottom, so slide it up by what was added */
+function grow(change,ms){var h=L.offsetHeight;change();var d=L.offsetHeight-h;if(!d)return;
+L.getAnimations().forEach(function(a){if(!a.transitionProperty)a.cancel()});
+L.animate([{transform:'translateY('+d+'px)'},{transform:'none'}],{duration:ms,easing:'cubic-bezier(.3,.7,.3,1)'})}
+async function blink(){face('blink');await wait(170);face('')}
+async function talk(t){
+face('lookright');CP.classList.add('ty');TX.textContent='';
+for(var i=0;i<t.q.length;i++){TX.textContent+=t.q[i];await wait(48)}
+await wait(380);GO.classList.add('dn');await wait(140);GO.classList.remove('dn');CP.classList.remove('ty');TX.textContent='Message your trainer';
+if(!HI.classList.contains('off')){HI.classList.add('off');await wait(180)}
+grow(function(){L.append(el('u',t.q))},380);
+await wait(500);
+var d=el('b me dots','<i></i><i></i><i></i>');
+grow(function(){L.querySelectorAll('.me').forEach(function(m){m.classList.remove('me')});L.append(d);L.append(AV);AV.style.top=d.offsetTop-3+'px'},380);face('glanceup');
+await wait(1300);
+var b=el('b me'),w=t.a.split(' ');b.textContent=w[0];
+grow(function(){d.replaceWith(b)},200);face('happy');
+for(i=1;i<w.length;i++){await wait(62);grow(function(){b.textContent+=' '+w[i]},200)}
+await wait(450);face('');
+if(t.c){var c=el('cd',t.c),o=el('ok',ok+t.ok),a=t.btn?el('act',t.btn):o;c.append(a);
+grow(function(){L.append(c)},420);face('lookright');
+if(t.btn){await wait(1900);a.classList.add('dn');await wait(170);a.replaceWith(o)}else await wait(500);
+face('happy');AV.classList.add('nod');await wait(1100);AV.classList.remove('nod');face('')}
+await wait(1500);await blink();await wait(1500)}
+async function run(){for(;;){
+L.classList.add('off');await wait(L.children.length?320:0);L.textContent='';L.classList.remove('off');HI.classList.remove('off');face('');
+await wait(1100);await blink();await wait(700);
+for(var i=0;i<TALKS.length;i++)await talk(TALKS[i])}}
+PP.hidden=false;PP.innerHTML=ic.pause;
+PP.onclick=function(){paused=!paused;PP.innerHTML=paused?ic.play:ic.pause;PP.setAttribute('aria-label',paused?'Play':'Pause')};
+L.textContent='';HI.classList.remove('off');
+new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting},{threshold:.35}).observe(K);
+run();
 })();
 </script>
 </body>
